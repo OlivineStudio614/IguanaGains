@@ -1,0 +1,12 @@
+:root {
+  --bg: #0a0a0f;
+  --surface: #12121a;
+  --green: #39ff14;
+  --purple: #b026ff;
+  --magenta: #ff2ec4;
+  --cyan: #00f0ff;
+  --cream: #f5f0c8;
+  --font-display: 'Titan One', cursive;
+  --font-body: 'Outfit', sans-serif;
+  --grad-brand: linear-gradient(100deg, var(--green), var(--cyan) 35%, var(--magenta) 70%, var(--purple));
+}
