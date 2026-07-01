@@ -1,5 +1,6 @@
 import { Routes, Route } from 'react-router-dom'
 import NavBar from './components/NavBar'
+import CartDrawer from './components/CartDrawer'
 import Footer from './components/Footer'
 import Home from './pages/Home'
 import Meals from './pages/Meals'
@@ -11,6 +12,7 @@ export default function App() {
   return (
     <>
       <NavBar />
+      <CartDrawer />
       <main>
         <Routes>
           <Route path="/" element={<Home />} />
